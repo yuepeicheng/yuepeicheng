@@ -2,9 +2,9 @@
 
 I'm currently building **Veil**, a zero-effort Chrome extension that uses machine learning (FastAPI + XGBoost) and an automated MLOps pipeline to detect and blur IMDb spoilers in real-time. Reach out if you are interested or want to collaborate!
 
-Other random stuff:
-I like badminton, visual art, gaming, reading good writing of any kind, and good stories (anime, k-dramas, movies, or a life story). 
 
+### Other random stuff:
+I like badminton, visual art, gaming, reading good writing of any kind, and good stories (anime, k-dramas, movies, or a life story). 
 If any of those things interest you (or not), please feel free to reach out and say hi!
 <!--
 **yuepeicheng/yuepeicheng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
