@@ -1,5 +1,5 @@
 ## Hi there 👋
-I'm Peicheng, a CS student at the University of Waterloo with a interest in ML, Vision, and autonomy.
+I'm Peicheng, a CS student at the University of Waterloo with a interest in physical AI (ML, Vision, and autonomy).
 <br><br>
 I'm currently building **Veil**, a zero-effort Chrome extension that uses machine learning (FastAPI + XGBoost) and an automated MLOps pipeline to detect and blur IMDb spoilers in real-time. Reach out if you are interested or want to collaborate!
 <br>
